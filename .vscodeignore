@@ -1,0 +1,14 @@
+.gitignore
+.superpowers/**
+docs/**
+reference/**
+scripts/**
+src/**
+test/**
+node_modules/**
+*.vsix
+images/*.svg
+# README screenshots are served from GitHub (vsce rewrites the relative paths
+# to raw.github URLs at package time), so shipping them inside the .vsix is
+# 1.3MB nobody ever reads.
+images/example-*.png

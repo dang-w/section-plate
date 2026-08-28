@@ -1,0 +1,30 @@
+{
+  "name": "theme-section-plate",
+  "displayName": "Section Plate",
+  "description": "A warm technical-plate theme in two variants — engineering drawing grammar for your editor.",
+  "version": "0.2.0",
+  "publisher": "dang-w",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Themes"],
+  "icon": "images/icon.png",
+  "repository": { "type": "git", "url": "https://github.com/dang-w/section-plate" },
+  "bugs": { "url": "https://github.com/dang-w/section-plate/issues" },
+  "keywords": [
+    "theme", "light", "dark", "warm", "paper", "technical",
+    "drafting", "engineering", "blueprint", "minimal", "section"
+  ],
+  "contributes": {
+    "themes": [
+      { "label": "Section Plate Light", "uiTheme": "vs",      "path": "./themes/section_plate_light.json" },
+      { "label": "Section Plate Dark",  "uiTheme": "vs-dark", "path": "./themes/section_plate_dark.json"  }
+    ]
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test 'test/**/*.test.mjs'",
+    "verify": "npm run build && npm test && node scripts/check-contrast.mjs"
+  },
+  "devDependencies": { "@vscode/vsce": "^3.9.2" }
+}
